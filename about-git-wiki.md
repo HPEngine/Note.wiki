@@ -3,6 +3,10 @@
 
 * 在github中创建仓库
 
-
 * 远程clone至桌面
+
 * 修改git中的文件
+
+* add、commit
+
+  ​
