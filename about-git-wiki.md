@@ -1,0 +1,1 @@
+how to use git-wiki as a note in windows.
